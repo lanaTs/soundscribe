@@ -27,3 +27,4 @@ Thumbs.db
 # Audio processing temporary files
 *.tmp
 *.cache
+*.wav
